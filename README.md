@@ -1,5 +1,7 @@
 # Ex.06 Book Front Cover Page Design
-## Date:
+## Date:5.12.2026
+## Name: Supriya R
+## Ref no:26011976
 
 ## AIM:
 To design a book front cover page using HTML and CSS.
